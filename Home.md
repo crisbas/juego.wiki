@@ -1,0 +1,1 @@
+diagrama de clases ![diagrama](file:///C:/Users/salak405/Downloads/WhatsApp%20Image%202024-10-24%20at%202.56.18%20PM.jpeg)b9-5350e96dbac0)
